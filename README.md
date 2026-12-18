@@ -4,7 +4,7 @@
 
 ## Скачать
 
-[Скачать APK для Android](https://github.com/meistermode/yandex-essentials-android/releases/latest/download/yandex-essentials-android-v1.0.0.apk)
+[Скачать APK для Android](https://github.com/meistermode/yandex-essentials-android/releases/latest/download/yandex-essentials-android-v1.0.2.apk)
 
 В релизе также приложена копия этого README. APK собран для тестирования и подписан отладочным ключом.
 
@@ -16,6 +16,8 @@
 - Добавление и удаление треков в избранном с обновлением списка.
 - Эквалайзер и выбор цвета интерфейса.
 - Экономия трафика: плейсхолдеры вместо обложек, более низкий доступный битрейт и увеличенный буфер аудио.
+- Поиск по избранным трекам.
+- Ссылка на репозиторий проекта в разделе «О приложении».
 
 ## Установка
 
