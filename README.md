@@ -1,3 +1,6 @@
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b8502e8e-0ba7-4c62-a480-016babe1a90d" />
+
+
 # Yandex Essentials для Android
 
 Плеер для Яндекс Музыки с поиском, избранным, очередью и режимом «Моя волна».
